@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <title>GREEN-API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <!-- Левая колонка: поля и кнопки -->
+    <div class="left">
+      <div class="block">
+        <input id="idInstance" placeholder="idInstance">
+        <input id="apiToken" placeholder="ApiTokenInstance">
+      </div>
+
+      <div class="block">
+        <button onclick="getSettings()">getSettings</button>
+        <button onclick="getStateInstance()">getStateInstance</button>
+      </div>
+
+      <div class="block">
+        <input id="phone" placeholder="77771234567">
+        <textarea id="message" rows="3" placeholder="Hello World!"></textarea>
+        <button onclick="sendMessage()">sendMessage</button>
+      </div>
+
+      <div class="block">
+        <input id="filePhone" placeholder="77771234567">
+        <input id="fileUrl" placeholder="https://my.site.com/img/horse.png">
+        <button onclick="sendFileByUrl()">sendFileByUrl</button>
+      </div>
+    </div>
+
+    <!-- Правая колонка: ответ -->
+    <div class="right">
+      <label for="response">Ответ:</label>
+      <textarea id="response" readonly></textarea>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

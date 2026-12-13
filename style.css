@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.container {
+  display: flex;
+  /* колонки встают рядом */
+  gap: 30px;
+  max-width: 900px;
+  margin: 40px auto;
+  /* по центру страницы */
+}
+
+.left {
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  /* отступ между блоками */
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  /* отступ между полями внутри блока */
+}
+
+.right {
+  flex: 1;
+  /* занимает всё оставшееся место */
+  display: flex;
+  flex-direction: column;
+}
+
+input,
+textarea,
+button {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+button {
+  padding: 12px;
+  background: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #eaf7ec;
+}
+
+#response {
+  flex: 1;
+  min-height: 500px;
+  font-family: monospace;
+}
